@@ -1,26 +1,26 @@
 {
   "summary": {
-    "updated_at": "2026-12-22T07:09:21.088732+00:00",
+    "updated_at": "2026-12-23T06:41:44.176928+00:00",
     "final_count": 221,
     "product_related": 30,
     "product_support": 19,
     "academic_output": 172,
-    "new_papers": 1
+    "new_papers": 0
   },
   "rows": [
     {
       "arxiv_id": "2612.03381",
       "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
       "authors": "Suping Sun, Yelin Chen, Fanjin Zhang, Shu Zhao, Jie Tang, Juanzi Li",
-      "translated_title": "ReproBoundary：编码智能体能否可靠地复现 AI 研究论文？",
-      "translated_abstract": "编码智能体能否可靠地复现已发表的研究目前尚不清楚。评估这种能力需要在资源限制下共同验证忠实的实验执行和结果有效性。我们引入了 ReproBoundary，这是一个包含来自七个 AI 会议的 47 项论文复现任务的基准，它是通过人工-LLM 辅助的流水线构建的，该流水线固定了执行要求、资源预算和评估协议。我们从执行轨迹中验证所需的阶段，并使用冻结的评估器从提交的输出中独立重新计算指标。我们的评估涵盖了执行成功率、性能差距、运行时间、token 使用量和安全性，并辅以一个通过试点信息丰富的失败诊断分类法，涵盖工作流的各个阶段。在跨越九种模型-智能体配置和五个基础模型的 423 次长周期运行中，只有 23.9% 满足我们的执行成功标准，执行成为主要瓶颈，并在 16.9% 的可评估运行中确认了安全违规。",
+      "translated_title": "ReproBoundary：编程智能体能可靠地复现AI研究论文吗？",
+      "translated_abstract": "编程智能体能否可靠地复现已发表的研究仍不明确。评估这一能力需要在资源限制下共同验证实验执行的忠实性和结果的有效性。我们引入了 ReproBoundary，这是一个包含来自七个AI会议的47篇论文复现任务的基准测试，通过人工-LLM辅助的流程构建，固定了执行要求、资源预算和评估协议。我们从执行轨迹中验证所需阶段，并使用固定的评估器从提交的输出中独立重新计算指标。我们的评估涵盖执行成功率、性能差距、运行时间、token使用量和安全性，并辅以一个基于初步实验的分类法，用于诊断工作流各阶段的失败原因。在跨越九种模型-智能体配置和五个基础模型的423次长周期运行中，仅有23.9%满足我们的执行成功标准，执行成为主要瓶颈，且在16.9%的可评估运行中确认存在安全违规。",
       "tag": "非产品相关",
       "topic_tags": [
         "智能体",
         "代码",
+        "Benchmark",
         "评测",
-        "安全",
-        "Benchmark"
+        "安全"
       ],
       "institutions": [],
       "abstract": "Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resource constraints. We introduce ReproBoundary, a benchmark of 47 paper-reproduction tasks from seven AI conferences, constructed through a human-LLM-assisted pipeline that fixes execution requirements, resource budgets, and evaluation protocols. We verify required stages from execution traces and independently recompute metrics from submitted outputs using frozen evaluators. Our evaluation covers execution success, performance gap, runtime, token usage, and safety, complemented by a pilot-informed taxonomy for diagnosing failures across workflow stages. Across 423 long-horizon runs spanning nine model-agent configurations and five base models, only 23.9% meet our execution success criteria, with execution emerging as the primary bottleneck and safety violations confirmed in 16.9% of assessable runs.",
