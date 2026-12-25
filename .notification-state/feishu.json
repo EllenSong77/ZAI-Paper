@@ -222,7 +222,8 @@
         "2610.26770",
         "2610.31372",
         "2611.04239",
-        "2612.03381"
+        "2612.03381",
+        "2612.40976"
       ],
       "bootstrapped": true,
       "delivered": {
@@ -290,10 +291,15 @@
           "delivered_at": "2026-12-22T07:09:59Z",
           "message_id": "om_x100b7d966aa3e8acb4c7e3ea1391348",
           "seq": 13
+        },
+        "2612.40976": {
+          "delivered_at": "2026-12-25T07:10:30Z",
+          "message_id": "om_x100b7dd520af7cb4c2e3ce0ece1dada",
+          "seq": 14
         }
       },
       "target_fingerprint": "bffdda1af3704bd8a537f328fd0c548a4d4ce356caececf7a48364463dc0343d",
-      "updated_at": "2026-12-22T07:09:59Z"
+      "updated_at": "2026-12-25T07:10:30Z"
     }
   },
   "version": 1
