@@ -1,13 +1,32 @@
 {
   "summary": {
-    "updated_at": "2026-12-24T06:52:53.572380+00:00",
-    "final_count": 221,
+    "updated_at": "2026-12-25T07:09:55.743580+00:00",
+    "final_count": 222,
     "product_related": 30,
     "product_support": 19,
-    "academic_output": 172,
-    "new_papers": 0
+    "academic_output": 173,
+    "new_papers": 1
   },
   "rows": [
+    {
+      "arxiv_id": "2612.40976",
+      "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "authors": "Yifei Zhang, Zezheng Huai, Jinhao Wu, Yitong Chen, Yubang Wang, Yang Wang, Changyi Li, Yuhao Xu, Haocheng Xu, Jiahao Lu, Shicheng Fang, Sixian Li, Haozhe Zhang, Xuyang Ge, Lei Xiao, Pengfang Qian, Qiming Fan, Yikang Zhou, Jingjing Gong, Yang Gao, Jing Huo, Jie Tang, Hechang Chen, Yuxin Wang, Kai Lv, Xipeng Qiu",
+      "translated_title": "$η_0$：智能体模型中机器人操作能力的涌现",
+      "translated_abstract": "我们提出了 $η_0$（ETA0），一个用于机器人操作的 27B 智能体模型。在 ETA 系统中，$η_0$ 通过一个名为 OpenETA 的共享接口控制仿真和实体机器人。给定一个目标，该模型会决定测量什么以及如何移动机器人，随后利用每次运动的结果来修正其计划。为了研究仅凭仿真经验能涌现出哪些能力，我们直接在来自 38 个 LIBERO 任务的 2,083 条成功轨迹上对基础模型进行了微调。这将 24 个 RoboCasa 厨房任务上的成功率从 25.0% 提升至 50.4%。在实体 Franka 机械臂上，仅使用仿真数据的变体在所有五次试验中都成功找到了在移动中途被改变的积木块，并将其放入托盘中。经过对记录轨迹的两轮迭代后，该变体在 LIBERO 上的成功率达到 85.5%，接近完整模型的 88.5%。在真实和仿真数据上共同训练后，$η_0$ 完成了 30 次 Franka 试验中的 29 次，并在训练期间未见过的 Piper 平台上协调了双臂。在 LIBERO-Pro 上，当任务发生改变时，$η_0$ 在 81.0% 的试验中取得成功，而已发表的三种视觉-语言-动作（VLA）模型的成功率仅为 0.0-0.8%。我们还观察到了单样本技能迁移。在看过机械臂写一次数字 2 之后，$η_0$ 无需进一步训练便在白板上写下了 ETA。",
+      "tag": "非产品相关",
+      "topic_tags": [
+        "智能体",
+        "模型",
+        "微调"
+      ],
+      "institutions": [],
+      "abstract": "We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA. Given a goal, the model decides what to measure and how to move the robot, then uses the result of each motion to revise its plan. To study which capabilities emerge from simulated experience alone, we fine-tune the base model directly on 2,083 successful trajectories from 38 LIBERO tasks. This raises success on 24 RoboCasa kitchen tasks from 25.0% to 50.4%. On a physical Franka arm, the simulation-only variant finds a block moved mid-reach and places it in the tray in all five trials. After two passes over the recorded trajectories, this variant reaches 85.5% on LIBERO, close to the full model's 88.5%. Trained on both real and simulated data, $η_0$ completes 29 of 30 Franka trials and coordinates two arms on a Piper platform unseen during training. On LIBERO-Pro, $η_0$ succeeds in 81.0% of trials where the task changes, compared with published rates of 0.0-0.8% for three vision-language-action (VLA) models. We also observe one-shot skill transfer. After seeing the arm write the digit 2 once, $η_0$ writes ETA on a whiteboard without further training.",
+      "metadata_enriched": true,
+      "published": "2026-12-24",
+      "pdf_url": "https://arxiv.org/pdf/2612.40976v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.40976v1"
+    },
     {
       "arxiv_id": "2612.03381",
       "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
