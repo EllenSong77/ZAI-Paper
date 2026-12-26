@@ -1,11 +1,11 @@
 {
   "summary": {
-    "updated_at": "2026-12-25T07:09:55.743580+00:00",
+    "updated_at": "2026-12-26T06:50:37.590792+00:00",
     "final_count": 222,
     "product_related": 30,
     "product_support": 19,
     "academic_output": 173,
-    "new_papers": 1
+    "new_papers": 0
   },
   "rows": [
     {
@@ -13,7 +13,7 @@
       "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
       "authors": "Yifei Zhang, Zezheng Huai, Jinhao Wu, Yitong Chen, Yubang Wang, Yang Wang, Changyi Li, Yuhao Xu, Haocheng Xu, Jiahao Lu, Shicheng Fang, Sixian Li, Haozhe Zhang, Xuyang Ge, Lei Xiao, Pengfang Qian, Qiming Fan, Yikang Zhou, Jingjing Gong, Yang Gao, Jing Huo, Jie Tang, Hechang Chen, Yuxin Wang, Kai Lv, Xipeng Qiu",
       "translated_title": "$η_0$：智能体模型中机器人操作能力的涌现",
-      "translated_abstract": "我们提出了 $η_0$（ETA0），一个用于机器人操作的 27B 智能体模型。在 ETA 系统中，$η_0$ 通过一个名为 OpenETA 的共享接口控制仿真和实体机器人。给定一个目标，该模型会决定测量什么以及如何移动机器人，随后利用每次运动的结果来修正其计划。为了研究仅凭仿真经验能涌现出哪些能力，我们直接在来自 38 个 LIBERO 任务的 2,083 条成功轨迹上对基础模型进行了微调。这将 24 个 RoboCasa 厨房任务上的成功率从 25.0% 提升至 50.4%。在实体 Franka 机械臂上，仅使用仿真数据的变体在所有五次试验中都成功找到了在移动中途被改变的积木块，并将其放入托盘中。经过对记录轨迹的两轮迭代后，该变体在 LIBERO 上的成功率达到 85.5%，接近完整模型的 88.5%。在真实和仿真数据上共同训练后，$η_0$ 完成了 30 次 Franka 试验中的 29 次，并在训练期间未见过的 Piper 平台上协调了双臂。在 LIBERO-Pro 上，当任务发生改变时，$η_0$ 在 81.0% 的试验中取得成功，而已发表的三种视觉-语言-动作（VLA）模型的成功率仅为 0.0-0.8%。我们还观察到了单样本技能迁移。在看过机械臂写一次数字 2 之后，$η_0$ 无需进一步训练便在白板上写下了 ETA。",
+      "translated_abstract": "我们提出了 $η_0$（ETA0），一个用于机器人操作的 27B 智能体模型。在 ETA 系统中，$η_0$ 通过一个名为 OpenETA 的共享接口控制仿真和实体机器人。给定一个目标，该模型会决定测量什么以及如何移动机器人，随后利用每次运动的结果来修正其计划。为了研究仅从仿真经验中涌现出哪些能力，我们直接在来自 38 个 LIBERO 任务的 2,083 条成功轨迹上对基础模型进行微调。这将 24 个 RoboCasa 厨房任务上的成功率从 25.0% 提升至 50.4%。在实体 Franka 机械臂上，仅使用仿真数据的变体在所有五次试验中都成功找到了在移动过程中被挪动的方块，并将其放入托盘中。在对记录的轨迹进行两轮学习后，该变体在 LIBERO 上的成功率达到 85.5%，接近完整模型的 88.5%。在真实和仿真数据上共同训练后，$η_0$ 完成了 30 次 Franka 试验中的 29 次，并在训练期间未见过的 Piper 平台上协调了双臂。在 LIBERO-Pro 上，$η_0$ 在任务发生变化的试验中成功率为 81.0%，而相比之下，三个视觉-语言-动作（VLA）模型的公开成功率为 0.0-0.8%。我们还观察到了单样本技能迁移。在看过机械臂写一次数字 2 之后，$η_0$ 无需进一步训练便在白板上写出了 ETA。",
       "tag": "非产品相关",
       "topic_tags": [
         "智能体",
