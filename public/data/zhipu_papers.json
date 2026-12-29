@@ -1,13 +1,55 @@
 {
   "summary": {
-    "updated_at": "2026-12-28T07:33:14.665453+00:00",
-    "final_count": 222,
+    "updated_at": "2026-12-29T07:46:51.224720+00:00",
+    "final_count": 224,
     "product_related": 30,
     "product_support": 19,
-    "academic_output": 173,
-    "new_papers": 0
+    "academic_output": 175,
+    "new_papers": 2
   },
   "rows": [
+    {
+      "arxiv_id": "2612.44530",
+      "title": "Easier to Read, Easier to Draw: Selectively Shaping Generative Latent Space with Vision-Language Supervision",
+      "authors": "Shizhan Liu, Zhuoyi Yang, Yuqing Cheng, Jiayan Teng, Wendi Zheng, Jiazheng Xu, Jie Tang",
+      "translated_title": "更易读，更易画：通过视觉-语言监督选择性塑造生成潜空间",
+      "translated_abstract": "VAE 的潜空间对于扩散模型的收敛至关重要。现有方法试图通过增强潜空间的语义来促进下游扩散模型的训练，但未能既融入丰富的语义监督又保持重建保真度。在本文中，我们发现来自视觉-语言模型（VLM）的监督不仅能在语义监督和重建保真度之间提供更好的平衡，还能选择性地增强特定的潜空间语义，从而改善相应领域的生成质量。我们在这一范式下训练了语言引导的视觉自编码器（LIVA），并显著改善了重建与生成之间的权衡。在匹配的训练预算下，LIVA 在 ImageNet 上的重建 PSNR 比 FLUX.2 VAE 高 2.4 dB，在 OmniDocBench 上高 2.5 dB，在我们的 DetailBench 上高 4.2 dB，同时平均生成得分提高了 6.1%。代码已在 https://github.com/zai-org/LIVA 公开。",
+      "tag": "非产品相关",
+      "topic_tags": [
+        "图像",
+        "多模态",
+        "生成",
+        "理解",
+        "模型"
+      ],
+      "institutions": [],
+      "abstract": "The latent space of a VAE is crucial for diffusion model convergence. Existing methods seek to facilitate downstream diffusion training by enhancing latent semantics, but fail to incorporate rich semantic supervision while preserving reconstruction fidelity. In this paper, we find that supervision from a vision-language model (VLM) can not only provide a better balance between semantic supervision and reconstruction fidelity but also selectively enhance specific latent semantics, thereby improving generation quality in the corresponding domains. We train a Language-Informed Visual Autoencoder (LIVA) under this paradigm and significantly improve the reconstruction-generation trade-off. Under matched training budgets, LIVA outperforms the FLUX.2 VAE in reconstruction PSNR by 2.4 dB on ImageNet, 2.5 dB on OmniDocBench, and 4.2 dB on our DetailBench, while improving the average generation score by 6.1%. The code is publicly available at https://github.com/zai-org/LIVA",
+      "metadata_enriched": true,
+      "published": "2026-12-28",
+      "pdf_url": "https://arxiv.org/pdf/2612.44530v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.44530v1"
+    },
+    {
+      "arxiv_id": "2612.41990",
+      "title": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+      "authors": "Jinyi Li, Jingbo Wang, Xuemiao Xu, Zilai Wang, Yiyang Yao, Dijia Zhan, Jie Tang",
+      "translated_title": "解耦反事实动作蒸馏：解决视觉-语言-动作模型中的去偏-操纵冲突",
+      "translated_abstract": "视觉-语言-动作（VLA）策略在分布内具有很高的准确率，但在反事实指令下往往会退化为依赖视觉捷径，执行熟悉的特定场景行为，而不是根据请求的目标采取行动。统一的动作空间指导加强了语言条件作用，但引发了去偏-操纵冲突，这会破坏夹爪命令、增加腕部旋转并过度加速名义到达。我们提出了解耦反事实动作蒸馏（DeCAD），它将专家模仿与在张开夹爪帧上的有界反事实目标相结合，使用同骨干网络的空提示视觉先验。与 VA-CAG 等双模型基线不同，DeCAD 将这种反事实行为蒸馏到单次前向传播的 7B 策略中，在 OpenVLA-OFT 上以 41.65 个动作/秒的速度运行，同时保持了 99.87% 的原生 LIBERO 性能。在测试时，我们可选的阶段主导锁存器（SDL）在学生模型和先验之间共享视觉特征，在到达开始时锁定先验主导地位，消除犹豫的前向加速同时保持横向转向，并在预测到夹爪闭合时关闭姿态指导。在四个核心 LIBERO-CF 测试套件中，DeCAD+SDL 在保留 99.48% 原生性能的同时，平均完成率比 VA-CAG 提高了一倍多（4.68% vs 2.20%）。零样本迁移到 $π_0$-LIBERO 时，仅 SDL 就将 CF-Spatial 完成率提高了 7.00%。",
+      "tag": "非产品相关",
+      "topic_tags": [
+        "多模态",
+        "智能体",
+        "强化学习",
+        "蒸馏",
+        "模型"
+      ],
+      "institutions": [],
+      "abstract": "Vision-language-action (VLA) policies achieve high in-distribution accuracy, yet often fall back on vision shortcuts under counterfactual instructions, executing familiar scene-specific behaviors instead of acting on the requested target. Uniform action-space guidance strengthens language conditioning, but creates a debiasing-manipulation conflict that corrupts gripper commands, inflates wrist rotation, and over-accelerates nominal reaches. We propose Decoupled Counterfactual Action Distillation (DeCAD), which combines expert imitation with bounded counterfactual targets on open-gripper frames using a same-backbone empty-prompt visual prior. Unlike dual-model baselines such as VA-CAG, DeCAD distills this counterfactual behavior into a single-pass 7B policy, running at 41.65 actions/s on OpenVLA-OFT while keeping 99.87% of native LIBERO performance. At test time, our optional Stage-Dominance Latch (SDL) shares visual features between the student and prior, latches prior dominance at reach onset, removes hesitant forward acceleration while keeping lateral steering, and turns off pose guidance once gripper closure is predicted. Across four core LIBERO-CF suites, DeCAD+SDL more than doubles mean completion over VA-CAG (4.68% vs. 2.20%) at 99.48% native retention. Transferred zero-shot to $π_0$-LIBERO, SDL alone raises CF-Spatial completion by 7.00%.",
+      "metadata_enriched": true,
+      "published": "2026-12-25",
+      "pdf_url": "https://arxiv.org/pdf/2612.41990v1",
+      "arxiv_url": "https://arxiv.org/abs/2612.41990v1"
+    },
     {
       "arxiv_id": "2612.40976",
       "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
