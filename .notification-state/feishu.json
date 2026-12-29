@@ -223,7 +223,9 @@
         "2610.31372",
         "2611.04239",
         "2612.03381",
-        "2612.40976"
+        "2612.40976",
+        "2612.41990",
+        "2612.44530"
       ],
       "bootstrapped": true,
       "delivered": {
@@ -296,10 +298,20 @@
           "delivered_at": "2026-12-25T07:10:30Z",
           "message_id": "om_x100b7dd520af7cb4c2e3ce0ece1dada",
           "seq": 14
+        },
+        "2612.41990": {
+          "delivered_at": "2026-12-29T07:47:26Z",
+          "message_id": "om_x100b7c02161a1ca8b3ed4e7647bbaad",
+          "seq": 15
+        },
+        "2612.44530": {
+          "delivered_at": "2026-12-29T07:47:26Z",
+          "message_id": "om_x100b7c02161a1ca8b3ed4e7647bbaad",
+          "seq": 16
         }
       },
       "target_fingerprint": "bffdda1af3704bd8a537f328fd0c548a4d4ce356caececf7a48364463dc0343d",
-      "updated_at": "2026-12-25T07:10:30Z"
+      "updated_at": "2026-12-29T07:47:26Z"
     }
   },
   "version": 1
